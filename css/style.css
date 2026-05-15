@@ -1,0 +1,64 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.contact-item i {
+    color: #333;
+}
+
+.green {
+    height: 8px;
+    width: 8px;
+    background-color: #28a745;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.text.g {
+    color: #28a745;
+}
+
+.social-icons i {
+    cursor: pointer;
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.social-icons i:hover {
+    color: #000;
+}
+
+.card {
+    border: none !important;
+}
+
+.city :hover img {
+    opacity: 0.8 !important;
+
+
+}
+
+/* .img :hover img{
+    background-image:;
+} */
+footer {
+    background-color: #1a1a1a !important;
+}
+
+.footer-link {
+    color: #6c757d !important;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover,
+.footer-link-special:hover,
+.footer-icon:hover,
+.Search:hover {
+    color: #ff0000 !important;
+}
